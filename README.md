@@ -34,7 +34,7 @@ PHP, MySQL, HTML, CSS, JavaScript
 ### Cart
 ![Cart](screenshot/cart.png)
 
-### Login
+### User Login
 ![Login](screenshot/user_login.png)
 
 ### Admin Login
