@@ -37,8 +37,8 @@ PHP, MySQL, HTML, CSS, JavaScript
 ### Login
 ![Login](screenshot/user_login.png)
 
-### Admin Dashboard
-![Dashboard](screenshot/dashboard.png)
-
 ### Admin Login
 ![Admin Login](screenshot/admin_login.png)
+
+### Admin Dashboard
+![Dashboard](screenshot/dashboard.png)
